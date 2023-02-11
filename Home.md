@@ -3,7 +3,10 @@
 ### - Nombre del Proyecto
 ## Where is it?
 ### - Integrantes, foto, mini biografía
-![Santiago Rey](https://drive.google.com/file/d/16AFAuq8Sh9pbJ851-BX9gcSaQaWOf-Oo/view?usp=share_link)
+[![20191231-152638.jpg](https://i.postimg.cc/NfrGGhzM/20191231-152638.jpg)](https://postimg.cc/xcnVgZYD)
+## Santiago Camilo Rey Benavides
+Estudiante de quinto semestre de ingeniería de sistemas en la Pontificia Universidad Javeriana, tengo 19 años, 
+
 
 ### ‣ Historias de Usuario incial del proyecto:
 
