@@ -21,5 +21,5 @@ Estudiante de quinto semestre de ingeniería de sistemas en la Pontificia Univer
 ### ‣ Diagrama de clases inicial del Proyecto:
 [![DIAGRAMA-DE-CLASES-WHERE-IS-IT.png](https://i.postimg.cc/HnNQwGwn/DIAGRAMA-DE-CLASES-WHERE-IS-IT.png)](https://postimg.cc/GTk8R5Sn)
 ### ‣ Pantallas principales de su aplicación usando una herramienta de mockups (Pencil, Balsamiq, marvelapp)
-
+Mockup iniciar sesión
 
