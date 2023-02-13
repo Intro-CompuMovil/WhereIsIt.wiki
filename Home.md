@@ -21,7 +21,7 @@ Estudiante de quinto semestre de ingeniería de sistemas en la Pontificia Univer
 ### ‣ Diagrama de clases inicial del Proyecto:
 [![DIAGRAMA-DE-CLASES-WHERE-IS-IT.png](https://i.postimg.cc/HnNQwGwn/DIAGRAMA-DE-CLASES-WHERE-IS-IT.png)](https://postimg.cc/GTk8R5Sn)
 ### ‣ Pantallas principales de su aplicación usando una herramienta de mockups (Pencil, Balsamiq, marvelapp)
-Mockup iniciar sesión
+### Mockup iniciar sesión
 [![MOCKUP-INICIAR-SESI-N.png](https://i.postimg.cc/Dwk2mk6x/MOCKUP-INICIAR-SESI-N.png)](https://postimg.cc/9rb3Nkv9)
 Mockup Registro de Usuarios
 [![MOCKUP-REGISTRO-USUARIOS.png](https://i.postimg.cc/Hn1gnb4V/MOCKUP-REGISTRO-USUARIOS.png)](https://postimg.cc/dk6XSkfY)
