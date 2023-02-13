@@ -5,7 +5,7 @@
 ### - Integrantes, foto, mini biografía
 [![20191231-152638.jpg](https://i.postimg.cc/NfrGGhzM/20191231-152638.jpg)](https://postimg.cc/xcnVgZYD)
 ## Santiago Camilo Rey Benavides
-Estudiante de quinto semestre de ingeniería de sistemas en la Pontificia Universidad Javeriana, tengo 19 años, 
+Estudiante de quinto semestre de ingeniería de sistemas en la Pontificia Universidad Javeriana, tengo 19 años, hago parte del equipo Los Celosos como desarrolador en el proyecto "Where is it?"
 
 
 ### ‣ Historias de Usuario incial del proyecto:
@@ -19,7 +19,7 @@ Estudiante de quinto semestre de ingeniería de sistemas en la Pontificia Univer
 [![HISTORIA-DE-USUARIO-N-MERO-7.png](https://i.postimg.cc/QCqMDct3/HISTORIA-DE-USUARIO-N-MERO-7.png)](https://postimg.cc/p5pvYhzG)
 [![HISTORIA-DE-USUARIO-N-MERO-7-1.png](https://i.postimg.cc/7YmLQ1d1/HISTORIA-DE-USUARIO-N-MERO-7-1.png)](https://postimg.cc/bsS8Znzd)
 ### ‣ Diagrama de clases inicial del Proyecto:
-
+[![DIAGRAMA-DE-CLASES-WHERE-IS-IT.png](https://i.postimg.cc/HnNQwGwn/DIAGRAMA-DE-CLASES-WHERE-IS-IT.png)](https://postimg.cc/GTk8R5Sn)
 ### ‣ Pantallas principales de su aplicación usando una herramienta de mockups (Pencil, Balsamiq, marvelapp)
 
 
