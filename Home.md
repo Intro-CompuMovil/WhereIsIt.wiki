@@ -22,4 +22,13 @@ Estudiante de quinto semestre de ingeniería de sistemas en la Pontificia Univer
 [![DIAGRAMA-DE-CLASES-WHERE-IS-IT.png](https://i.postimg.cc/HnNQwGwn/DIAGRAMA-DE-CLASES-WHERE-IS-IT.png)](https://postimg.cc/GTk8R5Sn)
 ### ‣ Pantallas principales de su aplicación usando una herramienta de mockups (Pencil, Balsamiq, marvelapp)
 Mockup iniciar sesión
+[![MOCKUP-INICIAR-SESI-N.png](https://i.postimg.cc/Dwk2mk6x/MOCKUP-INICIAR-SESI-N.png)](https://postimg.cc/9rb3Nkv9)
+Mockup Registro de Usuarios
+[![MOCKUP-REGISTRO-USUARIOS.png](https://i.postimg.cc/Hn1gnb4V/MOCKUP-REGISTRO-USUARIOS.png)](https://postimg.cc/dk6XSkfY)
+Mockup Pantalla principal
+[![MOCKUP-PANTALLA-PRINCIPAL.png](https://i.postimg.cc/NjHk7T1g/MOCKUP-PANTALLA-PRINCIPAL.png)](https://postimg.cc/0z9S9zW3)
+Mockup Pantalla principal 2
+[![MOCKUP-PANTALLA-PRINCIPAL-2.png](https://i.postimg.cc/5tfQYFgK/MOCKUP-PANTALLA-PRINCIPAL-2.png)](https://postimg.cc/681pFqDC)
+Mockup Menu opciones
+[![MOCKUP-MENU.png](https://i.postimg.cc/hGGxZdmz/MOCKUP-MENU.png)](https://postimg.cc/jDGLLCZt)
 
