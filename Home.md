@@ -11,6 +11,7 @@ Santiago Camilo Rey Benavides
 Jhoseph Samirt Lizarazo Murcia
 > Nací en Bogotá D.C., tengo 21 años, y actualmente curso 6to semestre de ingeniería de sistemas en la Pontificia Universidad Javeriana. Algunos de mis intereses radican en la seguridad digital, música, y la literatura non-fiction.
 
+![Santiago Camacho](https://user-images.githubusercontent.com/68712197/218617459-993f158a-98c2-4423-89d9-3c46b9238cbb.jpg)
 Santiago Camacho Villegas
 > Estoy en sexto semestre de ingeniería de sistemas en la PUJ.
 
