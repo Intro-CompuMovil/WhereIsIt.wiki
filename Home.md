@@ -1,7 +1,9 @@
 # Nombre del Grupo
 ## Los Celosos
+
 # Nombre del Proyecto
 ## Where is it?
+
 # Integrantes, foto, mini biografía
 [![20191231-152638.jpg](https://i.postimg.cc/NfrGGhzM/20191231-152638.jpg)](https://postimg.cc/xcnVgZYD)
 Santiago Camilo Rey Benavides
@@ -15,7 +17,8 @@ Jhoseph Samirt Lizarazo Murcia
 Santiago Camacho Villegas
 > Estoy en sexto semestre de ingeniería de sistemas en la PUJ.
 
-### ‣ Historias de Usuario incial del proyecto:
+
+# ‣ Historias de Usuario incial del proyecto
 [![HISTORIA-DE-USUARIO-N-MERO-1.png](https://i.postimg.cc/2jWvJt7Q/HISTORIA-DE-USUARIO-N-MERO-1.png)](https://postimg.cc/qgkz6jYq)
 [![HISTORIA-DE-USUARIO-N-MERO-1-1.png](https://i.postimg.cc/1tqgkgwm/HISTORIA-DE-USUARIO-N-MERO-1-1.png)](https://postimg.cc/BLJQDnmk)
 [![HISTORIA-DE-USUARIO-N-MERO-2.png](https://i.postimg.cc/Rh1W0jg2/HISTORIA-DE-USUARIO-N-MERO-2.png)](https://postimg.cc/Cn1hP6T4)
@@ -25,9 +28,11 @@ Santiago Camacho Villegas
 [![HISTORIA-DE-USUARIO-N-MERO-6.png](https://i.postimg.cc/7h4LjKq9/HISTORIA-DE-USUARIO-N-MERO-6.png)](https://postimg.cc/DJCFXdJ4)
 [![HISTORIA-DE-USUARIO-N-MERO-7.png](https://i.postimg.cc/QCqMDct3/HISTORIA-DE-USUARIO-N-MERO-7.png)](https://postimg.cc/p5pvYhzG)
 [![HISTORIA-DE-USUARIO-N-MERO-7-1.png](https://i.postimg.cc/7YmLQ1d1/HISTORIA-DE-USUARIO-N-MERO-7-1.png)](https://postimg.cc/bsS8Znzd)
-### ‣ Diagrama de clases inicial del Proyecto:
+
+# ‣ Diagrama de clases inicial del Proyecto
 [![DIAGRAMA-DE-CLASES-WHERE-IS-IT.png](https://i.postimg.cc/HnNQwGwn/DIAGRAMA-DE-CLASES-WHERE-IS-IT.png)](https://postimg.cc/GTk8R5Sn)
-### ‣ Pantallas principales de su aplicación usando una herramienta de mockups (Pencil, Balsamiq, marvelapp)
+
+# ‣ Pantallas principales de _Where is it?_ utilizando la herramienta Figma
 ### Mockup iniciar sesión
 [![MOCKUP-INICIAR-SESI-N.png](https://i.postimg.cc/Dwk2mk6x/MOCKUP-INICIAR-SESI-N.png)](https://postimg.cc/9rb3Nkv9)
 ### Mockup Registro de Usuarios
