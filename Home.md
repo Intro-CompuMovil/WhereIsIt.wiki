@@ -7,6 +7,12 @@
 Santiago Camilo Rey Benavides
 > Estudiante de quinto semestre de ingeniería de sistemas en la Pontificia Universidad Javeriana, tengo 19 años, hago parte del equipo Los Celosos como desarrolador en el proyecto "Where is it?"
 
+[![IMG-2-0.jpg](https://i.postimg.cc/gjzynXSv/IMG-2-0.jpg)](https://postimg.cc/S2PYPsps)
+Jhoseph Samirt Lizarazo Murcia
+> Nací en Bogotá D.C., tengo 21 años, y actualmente curso 6to semestre de ingeniería de sistemas en la Pontificia Universidad Javeriana. Algunos de mis intereses radican en la seguridad digital, música, y la literatura non-fiction.
+
+Santiago Camacho Villegas
+> Estoy en sexto semestre de ingeniería de sistemas en la PUJ.
 
 ### ‣ Historias de Usuario incial del proyecto:
 [![HISTORIA-DE-USUARIO-N-MERO-1.png](https://i.postimg.cc/2jWvJt7Q/HISTORIA-DE-USUARIO-N-MERO-1.png)](https://postimg.cc/qgkz6jYq)
